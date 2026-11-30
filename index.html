@@ -30,10 +30,26 @@
         "url": "https://cleaning.tayibh-transport.com/",
         "telephone": "+966564772037",
         "priceRange": "$$",
-        "areaServed": {
-          "@type": "City",
-          "name": "المدينة المنورة"
-        },
+        "areaServed": [
+          { "@type": "City", "name": "المدينة المنورة" },
+          { "@type": "Place", "name": "العزيزية المدينة المنورة" },
+          { "@type": "Place", "name": "العوالي المدينة المنورة" },
+          { "@type": "Place", "name": "قباء المدينة المنورة" },
+          { "@type": "Place", "name": "شوران المدينة المنورة" },
+          { "@type": "Place", "name": "الدفاع المدينة المنورة" },
+          { "@type": "Place", "name": "الخالدية المدينة المنورة" },
+          { "@type": "Place", "name": "الهجرة المدينة المنورة" },
+          { "@type": "Place", "name": "قربان المدينة المنورة" },
+          { "@type": "Place", "name": "سلطانة المدينة المنورة" },
+          { "@type": "Place", "name": "الربوة المدينة المنورة" },
+          { "@type": "Place", "name": "المذينب المدينة المنورة" },
+          { "@type": "Place", "name": "الجرف المدينة المنورة" },
+          { "@type": "Place", "name": "أبيار علي المدينة المنورة" },
+          { "@type": "Place", "name": "الحرة الشرقية المدينة المنورة" },
+          { "@type": "Place", "name": "الحرة الغربية المدينة المنورة" },
+          { "@type": "Place", "name": "الفيصلية المدينة المنورة" },
+          { "@type": "Place", "name": "الملك فهد المدينة المنورة" }
+        ],
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"],
@@ -241,7 +257,7 @@
       padding: 0 18px;
     }
 
-    /* Header: Logo Right | Centered Menu | Buttons Left */
+    /* Header */
     header {
       background: var(--card);
       border-bottom: 1px solid var(--border);
@@ -368,11 +384,11 @@
     .hero {
       background: linear-gradient(135deg, #062540 0%, #0a3d62 55%, #145388 100%);
       color: #ffffff;
-      padding: 56px 0 62px;
+      padding: 60px 0 66px;
     }
 
     .hero-inner {
-      max-width: 980px;
+      max-width: 1040px;
       margin: 0 auto;
       text-align: center;
     }
@@ -383,31 +399,32 @@
       border: 1px solid rgba(255, 255, 255, 0.28);
       padding: 6px 18px;
       border-radius: 999px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 700;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .hero h1 {
-      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
       font-weight: 900;
-      line-height: 1.28;
-      margin-bottom: 18px;
+      line-height: 1.25;
+      margin-bottom: 22px;
     }
 
     .hero-copy {
       text-align: right;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--radius);
-      padding: 24px 26px;
-      margin-bottom: 26px;
-      font-size: 1rem;
-      color: #f1f5f9;
+      padding: 28px 30px;
+      margin-bottom: 28px;
+      font-size: 1.04rem;
+      color: #f8fafc;
     }
 
     .hero-copy p {
-      margin-bottom: 14px;
+      margin-bottom: 16px;
+      line-height: 1.9;
     }
 
     .hero-copy p:last-child {
@@ -422,8 +439,8 @@
     }
 
     .hero-buttons .btn {
-      padding: 14px 26px;
-      font-size: 1.04rem;
+      padding: 15px 28px;
+      font-size: 1.05rem;
     }
 
     /* Sections */
@@ -587,6 +604,44 @@
       height: 380px;
       border: 0;
       display: block;
+    }
+
+    /* Districts Bar under Map */
+    .districts-bar {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      margin-top: 22px;
+    }
+
+    .districts-bar h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .districts-bar p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 16px;
+    }
+
+    .districts-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .districts-list span {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #0f172a;
+      padding: 6px 13px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
     }
 
     /* Dark Sleek Form */
@@ -849,6 +904,9 @@
       .dark-form-wrap {
         padding: 26px 18px;
       }
+      .hero-copy {
+        padding: 20px 18px;
+      }
     }
 
     @media (min-width: 821px) {
@@ -895,7 +953,7 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero Section موسع وواضح لفهرسة جوجل -->
   <section class="hero">
     <div class="container hero-inner">
       <span class="hero-badge">نغطي جميع أنحاء المدينة المنورة على مدار اليوم</span>
@@ -903,13 +961,13 @@
 
       <div class="hero-copy">
         <p>
-          إذا كنت تبحث عن <strong>شركة تنظيف بالمدينة المنورة</strong> تجمع بين دقة التنفيذ والالتزام بالمواعيد والمحافظة على سلامة الأسطح والمفروشات، فأنت في المكان المناسب. نقدم خدمات متكاملة تشمل <strong>تنظيف شقق بالمدينة المنورة</strong> سواء كانت شققا مفروشة تحتاج إلى تجديد شامل أو شققا جديدة بعد أعمال التشطيب والدهانات التي تتطلب عناية دقيقة لإزالة البقايا دون خدش الأرضيات أو الإضرار بالدهانات.
+          تقدم هذه الصفحة دليلا شاملا ومباشرا لخدمات <strong>شركة تنظيف بالمدينة المنورة</strong> المتخصصة في أعمال النظافة الشاملة والتعقيم للوحدات السكنية والتجارية والمرافق الحيوية. سواء كنت تحتاج إلى <strong>تنظيف شقق بالمدينة المنورة</strong> بعد التشطيب والدهانات لإزالة بقايا الجبس والغبار والأسمنت دون إتلاف الأرضيات، أو تنظيف شقق مفروشة ومأهولة تحتاج إلى عناية دقيقة بالمطابخ والحمامات والغرف، فإن التنفيذ يتم بخطوات منظمة تراعي طبيعة كل مساحة وتفاصيلها.
         </p>
         <p>
-          كما نوفر خدمات <strong>تنظيف منازل بالمدينة المنورة</strong> للبيوت والفلل بكافة أدوارها وغرفها ومطابخها ومرافقها الصحية وأحواشها، إلى جانب خدمة <strong>تنظيف خزانات بالمدينة المنورة</strong> للخزانات الأرضية والعلوية مع الغسيل والتعقيم المعتمد لضمان نقاء المياه وصلاحيتها للاستخدام المنزلي اليومي.
+          كما نوفر خدمات متكاملة في مجال <strong>تنظيف منازل بالمدينة المنورة</strong> للبيوت والفلل متعددة الأدوار والغرف والمداخل والدرج والأحواش الخارجية، إلى جانب خدمة <strong>تنظيف خزانات بالمدينة المنورة</strong> للخزانات الأرضية والعلوية التي تشمل تفريغ المياه وإزالة الرواسب والطحالب ثم الغسيل والتعقيم بمواد صحية معتمدة وشطف الخزان لضمان نقاء المياه المخصصة للاستخدام اليومي.
         </p>
         <p>
-          ولأن راحة الأسرة واستقبال الضيوف يتطلبان عناية خاصة بالمفروشات، ننفذ أعمال <strong>تنظيف مجالس بالمدينة المنورة</strong> و<strong>تنظيف كنب بالمدينة المنورة</strong> وتنظيف السجاد والمفروشات في موقع العميل بمواد مخصصة لكل خامة مع شفط عميق وتجفيف سريع، بالإضافة إلى باقات متخصصة في تنظيف الشركات والمكاتب والمنشآت التجارية داخل المدينة المنورة.
+          وفي جانب العناية بالمفروشات والضيافة، ننفذ خدمات <strong>تنظيف مجالس بالمدينة المنورة</strong> و<strong>تنظيف كنب بالمدينة المنورة</strong> وتنظيف السجاد والموكيت والستائر والمراتب في موقع العميل بمواد مخصصة لكل خامة مع شفط عميق وتجفيف متوازن يحافظ على الألوان والأنسجة، بالإضافة إلى خدمات تنظيف الشركات والمكاتب الإدارية والمنشآت التجارية داخل المدينة المنورة وفق مواعيد مرنة.
         </p>
       </div>
 
@@ -1136,7 +1194,7 @@
     </div>
   </section>
 
-  <!-- 3. نطاق الخدمة -->
+  <!-- 3. نطاق الخدمة + أحياء المدينة المنورة تحت الخريطة -->
   <section id="map-section" style="padding-top: 10px;">
     <div class="container">
       <div class="map-card">
@@ -1151,6 +1209,53 @@
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade">
         </iframe>
+      </div>
+
+      <div class="districts-bar">
+        <h3>الأحياء والمناطق المغطاة في المدينة المنورة</h3>
+        <p>نقدم خدمات التنظيف في مختلف أحياء المدينة المنورة وضواحيها وفق المواعيد المتفق عليها:</p>
+        <div class="districts-list">
+          <span>العزيزية</span>
+          <span>العوالي</span>
+          <span>قباء</span>
+          <span>شوران</span>
+          <span>الدفاع</span>
+          <span>الخالدية</span>
+          <span>الهجرة</span>
+          <span>قربان</span>
+          <span>سلطانة</span>
+          <span>المنطقة المركزية</span>
+          <span>الربوة</span>
+          <span>المذينب</span>
+          <span>الجرف</span>
+          <span>الحرة الشرقية</span>
+          <span>الحرة الغربية</span>
+          <span>أبيار علي</span>
+          <span>المبعوث</span>
+          <span>الاسكان</span>
+          <span>الفيصلية</span>
+          <span>الفتح</span>
+          <span>العنابس</span>
+          <span>السحمان</span>
+          <span>بني حارثة</span>
+          <span>بني ظفر</span>
+          <span>سيد الشهداء</span>
+          <span>العيون</span>
+          <span>الملك فهد</span>
+          <span>الحديقة</span>
+          <span>القصواء</span>
+          <span>البدراني</span>
+          <span>الراية</span>
+          <span>السلام</span>
+          <span>طريق المطار</span>
+          <span>طريق الهجرة</span>
+          <span>العاقول</span>
+          <span>البركة</span>
+          <span>الوعيرة</span>
+          <span>الدعيثة</span>
+          <span>الخليل</span>
+          <span>الأزهري</span>
+        </div>
       </div>
     </div>
   </section>
